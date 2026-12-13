@@ -1,0 +1,21 @@
+[package]
+name = "yOtherTray"
+version = "0.1.0"
+edition = "2024"
+description = "Windows 11 其他系统托盘图标管理工具"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+gpui-kit = "0.13.0"
+image = { version = "0.25", default-features = false, features = ["png"] }
+winreg = "0.52"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"
+
+[build-dependencies]
+winres = "0.1.12"

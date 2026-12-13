@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">yOtherTray mark</title>
+  <!-- 无底色版本：用于单色、反白和深色背景。几何与 yothertray-symbol.svg 完全一致。 -->
+  <path id="tray" fill="#172033" d="M 43 122 A 13 13 0 0 1 69 122 V 170 A 15 15 0 0 0 84 185 H 172 A 15 15 0 0 0 187 170 V 122 A 13 13 0 0 1 213 122 V 170 A 41 41 0 0 1 172 211 H 84 A 41 41 0 0 1 43 170 Z"/>
+  <rect id="glyph" x="96" y="46" width="64" height="64" rx="16" fill="#0078D4"/>
+</svg>
